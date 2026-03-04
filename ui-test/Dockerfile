@@ -1,4 +1,4 @@
-FROM docker.io/library/node:20.3.1@sha256:2f0b0c15f97441defa812268ee943bbfaaf666ea6cf7cac62ee3f127906b35c6 AS node
+FROM docker.io/library/node:25.8.0@sha256:508d817af6ec83e38d24a3d7da7da34b7119085c1d213abf0b7a3fab5dac5bf1 AS node
 
 RUN apt-get update && apt-get install --no-install-recommends -y \
     software-properties-common 
